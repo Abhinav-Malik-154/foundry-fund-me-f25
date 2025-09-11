@@ -9,10 +9,10 @@ out/
 /broadcast/
 
 # Docs
+temp_auto_push.bat
 docs/
 
 # Dotenv file
-.env
 
 .keystore
 
@@ -20,4 +20,8 @@ docs/
 
 zkout/
 
-.DS_Store
+.DS_Store.gitignore
+temp_interactive_push.bat
+branch_structure.json
+config.bat
+node_modules
